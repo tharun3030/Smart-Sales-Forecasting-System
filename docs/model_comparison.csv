@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2
+Linear Regression,2224.99,6774.59,0.9135
+Random Forest,1540.53,5189.21,0.9493
+XGBoost,1560.89,4257.39,0.9658
